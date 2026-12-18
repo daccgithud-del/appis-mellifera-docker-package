@@ -1,0 +1,44 @@
+HELP.md
+target/
+!target/ApisMellifera-0.0.1-SNAPSHOT.jar
+!target/ApisMellifera-0.0.1-SNAPSHOT.jar.original
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/main/**/resources/uploads/
+!**/src/test/**/target/
+
+.env
+
+logs/**
+*.log
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Samples ###
+src/main/resources/uploads

@@ -1,0 +1,60 @@
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/apismellifera_db}
+      auto-index-creation: ${MONGODB_AUTO_INDEX_CREATION:true}
+
+  devtools:
+    restart:
+      enabled: ${DEVTOOLS_RESTART_ENABLED:true}
+
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:appis82263@gmail.com}
+    password: ${MAIL_PASSWORD:xlkj wdba wnds xvty}
+    protocol: ${MAIL_PROTOCOL:smtp}
+    properties:
+      mail.smtp.auth: ${MAIL_SMTP_AUTH:true}
+      mail.smtp.starttls.enable: ${MAIL_SMTP_STARTTLS_ENABLE:true}
+      mail.smtp.ssl.trust: ${MAIL_SMTP_SSL_TRUST:smtp.gmail.com}
+      mail.debug: ${MAIL_DEBUG:true}
+  
+  main:
+    allow-circular-references: ${ALLOW_CIRCULAR_REFERENCES:true}
+
+  servlet:
+    multipart:
+      enabled: ${MULTIPART_ENABLED:true}
+      file-size-threshold: ${MULTIPART_FILE_SIZE_THRESHOLD:2MB}
+      max-file-size: ${MULTIPART_MAX_FILE_SIZE:10MB}
+      max-request-size: ${MULTIPART_MAX_REQUEST_SIZE:10MB}
+
+server:
+  servlet:
+    context-path: ${SERVER_CONTEXT_PATH:/app/v1/appismellifera}
+
+springdoc:
+  api-docs:
+    path: ${API_DOCS_PATH:/api-docs}
+
+upload:
+  base:
+    directory: ${UPLOAD_BASE_DIRECTORY:src/main/resources/uploads/}
+
+modelo:
+  cachear: ${MODELO_CACHEAR:true}
+  rutas:
+    codex: ${MODELO_RUTA_CODEX:classpath:models/estandar_codex.onnx}
+    miel: ${MODELO_RUTA_MIEL:classpath:models/modelo_miel.onnx}
+
+front:
+  site:
+    url: ${FRONT_SITE_URL:http://localhost:5173/}
+
+google:
+  drive:
+    credentials:
+      path: ${GOOGLE_DRIVE_CREDENTIALS_PATH:classpath:credentials/credentials.json}
+    folder:
+      id: ${GOOGLE_DRIVE_FOLDER_ID:}
